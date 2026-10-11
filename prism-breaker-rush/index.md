@@ -10,20 +10,22 @@ permalink: /prism-breaker-rush/
 [English](en/)
 
 - 최초 작성·적용: 2026년 10월 10일
+- 최근 갱신: 2026년 10월 12일
 - 공개 개발자: 릴리게임즈 / 운영 주체: 릴리에스앤씨
 - 문의: [lilygames@lilysnc.com](mailto:lilygames@lilysnc.com)
 - 홈페이지: https://lilygames.lilysnc.com
 - 서비스: Prism Breaker Rush
 - 웹 버전: https://prismbreakerrush.pages.dev
 - Android 패키지: com.lilysnc.prismbreakerrush
+- iOS / iPadOS 번들 ID: com.lilysnc.prismbreakerrush
 
 ## 1. 적용 범위
 
-이 방침은 Prism Breaker Rush 웹 버전과 동일한 게임의 Android·게임 포털 배포본에 적용됩니다. 앱·포털 배포본의 제공 여부와 기능은 배포 채널에 따라 다를 수 있습니다. Poki·CrazyGames·Google Play를 통해 이용하는 경우 해당 플랫폼의 개인정보처리방침도 함께 확인해 주세요. 이 방침에 배포 채널을 설명한 것이 해당 채널의 출시·승인을 의미하지는 않습니다.
+이 방침은 Prism Breaker Rush 웹 버전과 동일한 게임의 Android·iOS·iPadOS·게임 포털 배포본에 적용됩니다. 앱·포털 배포본의 제공 여부와 기능은 배포 채널에 따라 다를 수 있습니다. Poki·CrazyGames·Google Play·Apple App Store·TestFlight를 통해 이용하는 경우 해당 플랫폼의 개인정보처리방침도 함께 확인해 주세요. 이 방침에 배포 채널을 설명한 것이 해당 채널의 정식 출시·승인을 의미하지는 않습니다.
 
 ## 2. 게임 진행과 기기 저장
 
-게임은 회원가입 없이 실행됩니다. 최고 점수, 최고 완료 층, 코인, 이어하기 집계, 클리어한 보드의 기록, 본 안내 및 사운드·언어 설정을 기기의 웹 저장소(localStorage)에 저장합니다. Android 배포본은 앱 전용 웹 저장소, 웹 배포본은 해당 브라우저의 저장소를 사용합니다. 오류 확인을 위한 진단 기록이 기기에 저장될 수 있습니다.
+게임은 회원가입 없이 실행됩니다. 최고 점수, 최고 완료 층, 코인, 이어하기 집계, 클리어한 보드의 기록, 본 안내 및 사운드·언어 설정을 기기의 웹 저장소(localStorage)에 저장합니다. Android·iOS·iPadOS 배포본은 앱 전용 웹 저장소, 웹 배포본은 해당 브라우저의 저장소를 사용합니다. 오류 확인을 위한 진단 기록이 기기에 저장될 수 있으며, 여기에는 기기·앱 버전, 화면 크기, 성능·오류 정보, 게임 상태와 터치 종류·좌표가 포함됩니다. 공개 앱 빌드는 이 진단 기록을 운영자의 서버로 자동 전송하지 않습니다.
 
 게임 코드는 이름·이메일·실명·연락처를 입력받지 않으며, 위 로컬 진행·설정·진단 기록을 운영자의 별도 서버에 자동 전송하지 않습니다. 플랫폼 SDK의 처리와 웹 접속 정보는 아래 항목에서 구분해 설명합니다.
 
@@ -35,6 +37,7 @@ permalink: /prism-breaker-rush/
 - **Poki 배포본:** Poki SDK를 사용해 게임 로딩 완료·플레이 시작·중지 등 상태 신호를 전달합니다. 플랫폼의 일반 광고와 보상형 광고를 사용할 수 있으며, 보상형 이어하기는 이용자가 선택합니다. Poki 및 광고 제공자는 플랫폼·광고 서비스 운영에 필요한 쿠키, 기기·브라우저 정보 및 식별자 등을 각자의 정책에 따라 처리할 수 있습니다.
 - **CrazyGames 배포본:** CrazyGames SDK를 사용해 로딩·플레이 시작·중지 등 상태 신호를 전달합니다. 현재 게임 어댑터에는 CrazyGames 보상형 광고가 활성화되어 있지 않습니다. 플랫폼 자체의 서비스·광고 관련 처리에는 CrazyGames의 정책이 적용됩니다.
 - **Android / Google Play 배포본:** 현재 Android 프로젝트는 게임 파일을 앱에 포함하는 Capacitor 구성입니다. Google AdMob 광고 SDK나 별도의 분석 SDK를 포함하지 않습니다. 게임 파일은 기기에서 실행되며 정책 페이지 등 외부 링크에는 인터넷 연결이 필요합니다. Google Play의 앱 배포·스토어 서비스 처리는 Google의 정책을 따릅니다.
+- **iOS / iPadOS / App Store·TestFlight 배포본:** 게임 코드·이미지·글꼴·소리를 앱에 포함하는 Capacitor / WKWebView 구성으로, 게임은 오프라인으로 실행됩니다. 현재 배포본에는 광고·별도 분석 SDK·회원가입·앱 내 구입이 없습니다. 기록·코인·설정은 기기에 저장됩니다. 설정의 정책 링크는 인터넷 연결이 필요한 시스템 Safari 화면으로 열며, 이 정책 사이트의 GitHub 호스팅 서비스는 IP 주소·기기·요청 정보 등을 자체 정책에 따라 처리할 수 있습니다. 앱 배포·TestFlight 테스트 서비스는 Apple의 정책을 따릅니다.
 
 배포 채널에 따라 기능이 달라지거나 광고·분석 처리가 추가되면 해당 배포본 출시 전에 이 방침과 필요한 스토어 고지를 갱신합니다.
 
@@ -44,7 +47,7 @@ permalink: /prism-breaker-rush/
 
 ## 5. 처리 목적과 이용자 선택
 
-로컬 저장은 게임 기록·재화·설정을 유지하기 위한 것입니다. 사운드와 언어는 설정에서 변경할 수 있습니다. 브라우저의 해당 사이트 데이터를 지우거나 Android 앱 데이터를 삭제하면 로컬 기록·설정이 삭제됩니다. 앱 삭제 시 앱 전용 저장 데이터도 삭제됩니다. 저장소에 접근할 수 없는 환경에서는 기록이 유지되지 않을 수 있습니다.
+로컬 저장은 게임 기록·재화·설정을 유지하기 위한 것입니다. 사운드와 언어는 설정에서 변경할 수 있습니다. 브라우저의 해당 사이트 데이터를 지우거나 Android 앱 데이터를 삭제하면 로컬 기록·설정이 삭제됩니다. iOS·iPadOS에서는 앱을 삭제하면 앱 전용 로컬 저장 데이터가 삭제됩니다. 앱 정리하기(Offload)는 앱 데이터 삭제와 다릅니다. 시스템 백업·복원 여부는 기기 설정에 따르며, 게임은 별도의 클라우드 동기화·복구 기능을 제공하지 않습니다. 저장소에 접근할 수 없는 환경에서는 기록이 유지되지 않을 수 있습니다.
 
 운영자가 별도로 보관하지 않는 기기 기록은 운영자에게 연락하여 복구하거나 삭제할 수 없습니다. 보상형 광고를 선택하지 않아도 게임을 플레이할 수 있습니다.
 
@@ -57,10 +60,11 @@ permalink: /prism-breaker-rush/
 | Poki | Poki 배포본의 플랫폼 SDK·플레이 상태·광고 서비스 |
 | CrazyGames | CrazyGames 배포본의 플랫폼 SDK·플레이 상태·포털 서비스 |
 | Google | Google Play 배포본의 앱 배포 및 문의 이메일 서비스 |
+| Apple | iOS·iPadOS 앱 배포, App Store 및 TestFlight 서비스 |
 
 각 제공자의 글로벌 인프라에서 국외 처리가 발생할 수 있으며, 처리 항목·보유 기간·이용자 선택 등 세부 사항은 각 제공자의 정책을 따릅니다.
 
-[Cloudflare 정책](https://www.cloudflare.com/privacypolicy/) · [GitHub 정책](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) · [Poki 정책](https://poki.com/en/privacy) · [CrazyGames 정책](https://www.crazygames.com/privacy-policy) · [Google 정책](https://policies.google.com/privacy)
+[Cloudflare 정책](https://www.cloudflare.com/privacypolicy/) · [GitHub 정책](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement) · [Poki 정책](https://poki.com/en/privacy) · [CrazyGames 정책](https://www.crazygames.com/privacy-policy) · [Google 정책](https://policies.google.com/privacy) · [Apple 정책](https://www.apple.com/legal/privacy/)
 
 ## 7. 보유·삭제
 
@@ -81,3 +85,4 @@ permalink: /prism-breaker-rush/
 ## 변경 이력
 
 - 2026-10-10: Prism Breaker Rush 최초 공개. 기기 저장·웹 호스팅·배포 채널별 SDK 및 광고 처리를 구분하여 고지.
+- 2026-10-12: iOS·iPadOS·App Store·TestFlight 적용 범위, 광고·분석·앱 내 구입 없는 오프라인 앱, 로컬 진단 항목, Safari 정책 링크 및 앱 삭제·백업 차이를 명시.
