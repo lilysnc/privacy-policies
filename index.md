@@ -106,6 +106,18 @@ permalink: /
       <span>Android package: com.lilysnc.catparcel · Google Play and web · AdMob ads · No analytics or payments · Effective 4 October 2026</span>
     </a>
   </li>
+  <li>
+    <a class="policy-card" href="{{ '/xtris/' | relative_url }}">
+      <strong>XTRIS</strong>
+      <span>Android 패키지: com.lilysnc.xtris · Google Play · 기기 저장·Play 게임즈 리더보드 · 광고 비활성화 · 시행일: 2026년 10월 15일</span>
+    </a>
+  </li>
+  <li>
+    <a class="policy-card" href="{{ '/xtris/en/' | relative_url }}">
+      <strong>XTRIS (English)</strong>
+      <span>Android package: com.lilysnc.xtris · Google Play · Device storage and Play Games leaderboards · Ads disabled · Effective 15 October 2026</span>
+    </a>
+  </li>
 </ul>
 
 새로운 게임을 출시할 때 이 페이지에 게임별 개인정보처리방침을 추가합니다.
