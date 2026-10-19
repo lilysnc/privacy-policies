@@ -118,6 +118,18 @@ permalink: /
       <span>Android package: com.lilysnc.xtris · Google Play · Device storage and Play Games leaderboards · Ads disabled · Effective 15 October 2026</span>
     </a>
   </li>
+  <li>
+    <a class="policy-card" href="{{ '/florasaga/' | relative_url }}">
+      <strong>Flora Saga</strong>
+      <span>Android 패키지: com.lilysnc.florasaga · Google Play · 기기 저장만 사용 · 광고·분석·계정 없음 · 시행일: 2026년 10월 19일</span>
+    </a>
+  </li>
+  <li>
+    <a class="policy-card" href="{{ '/florasaga/en/' | relative_url }}">
+      <strong>Flora Saga (English)</strong>
+      <span>Android package: com.lilysnc.florasaga · Google Play · Device-only storage · No ads, analytics, or accounts · Effective 19 October 2026</span>
+    </a>
+  </li>
 </ul>
 
 새로운 게임을 출시할 때 이 페이지에 게임별 개인정보처리방침을 추가합니다.
