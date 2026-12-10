@@ -130,6 +130,18 @@ permalink: /
       <span>Android package: com.lilysnc.florasaga · Google Play · Device-only storage · No ads, analytics, or accounts · Effective 19 October 2026</span>
     </a>
   </li>
+  <li>
+    <a class="policy-card" href="{{ '/digger-nyan/' | relative_url }}">
+      <strong>냥파팡</strong>
+      <span>Android 패키지: com.lilysnc.diggernyan · Google Play · 기기 저장 · Google AdMob 전면 광고 · Firebase Analytics · 시행일: 2026년 12월 10일</span>
+    </a>
+  </li>
+  <li>
+    <a class="policy-card" href="{{ '/digger-nyan/en/' | relative_url }}">
+      <strong>Digger Nyan (English)</strong>
+      <span>Android package: com.lilysnc.diggernyan · Google Play · Device storage · Google AdMob interstitials · Firebase Analytics · Effective 10 December 2026</span>
+    </a>
+  </li>
 </ul>
 
 새로운 게임을 출시할 때 이 페이지에 게임별 개인정보처리방침을 추가합니다.
