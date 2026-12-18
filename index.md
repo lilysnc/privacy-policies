@@ -142,6 +142,18 @@ permalink: /
       <span>Android package: com.lilysnc.diggernyan · Google Play · Device storage · Google AdMob interstitials · Firebase Analytics · Effective 10 December 2026</span>
     </a>
   </li>
+  <li>
+    <a class="policy-card" href="{{ '/boing-back/' | relative_url }}">
+      <strong>폴짝단</strong>
+      <span>Android 패키지: com.lilysnc.boingback · Google Play · Poki · CrazyGames · 기기 저장 · Google AdMob 배너·전면·보상형 광고 · Firebase Analytics · 시행일: 2026년 12월 19일</span>
+    </a>
+  </li>
+  <li>
+    <a class="policy-card" href="{{ '/boing-back/en/' | relative_url }}">
+      <strong>Boing Back (English)</strong>
+      <span>Android package: com.lilysnc.boingback · Google Play · Poki · CrazyGames · Device storage · Google AdMob banner, interstitial and rewarded ads · Firebase Analytics · Effective 19 December 2026</span>
+    </a>
+  </li>
 </ul>
 
 새로운 게임을 출시할 때 이 페이지에 게임별 개인정보처리방침을 추가합니다.
