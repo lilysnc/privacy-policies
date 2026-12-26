@@ -15,5 +15,6 @@
 - Flora Saga: https://lilysnc.github.io/privacy-policies/florasaga/ (영문 /florasaga/en/)
 - 냥파팡 / Digger Nyan: https://lilysnc.github.io/privacy-policies/digger-nyan/ (영문 /digger-nyan/en/)
 - 폴짝단 / Boing Back: https://lilysnc.github.io/privacy-policies/boing-back/ (영문 /boing-back/en/)
+- 무능력용사 / Starless Hero: https://lilysnc.github.io/privacy-policies/starless-hero/ (영문 /starless-hero/en/)
 
 각 게임 정책은 `<game-slug>/index.md`에 저장하고, `_layouts/default.html`과 `assets/style.css`를 공통으로 사용합니다.
