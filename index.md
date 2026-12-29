@@ -157,13 +157,13 @@ permalink: /
   <li>
     <a class="policy-card" href="{{ '/starless-hero/' | relative_url }}">
       <strong>무능력용사</strong>
-      <span>앱인토스 미니앱 starlesshero · 토스 저장소 · 토스 전면·보상형 광고 · 토스포인트 프로모션 · 앱인토스 이용 통계 · 시행일: 2026년 12월 26일</span>
+      <span>com.lilysnc.starlesshero · Google AdMob 배너·전면·보상형 광고 · 앱인토스 미니앱 starlesshero · 토스 저장소·광고 · 토스포인트 프로모션 · 앱인토스 이용 통계 · 시행일: 2026년 12월 30일</span>
     </a>
   </li>
   <li>
     <a class="policy-card" href="{{ '/starless-hero/en/' | relative_url }}">
       <strong>Starless Hero (English)</strong>
-      <span>Apps in Toss mini-app starlesshero · Toss storage · Toss interstitial and rewarded ads · Toss Points promotion · Apps in Toss usage statistics · Effective 26 December 2026</span>
+      <span>com.lilysnc.starlesshero · Google AdMob banner, interstitial and rewarded ads · Apps in Toss mini-app starlesshero · Toss storage and ads · Toss Points promotions · Apps in Toss usage statistics · Effective 30 December 2026</span>
     </a>
   </li>
 </ul>
